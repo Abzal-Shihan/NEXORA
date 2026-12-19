@@ -1,0 +1,252 @@
+:root {
+  --navy: #10051f;
+  --navy-light: #1b0b35;
+  --gold: #b46cff;
+  --gold-light: #d7b4ff;
+  --cream: #f5edff;
+  --white: #FFFFFF;
+  --muted: #b9a8cf;
+  --border: rgba(215, 180, 255, 0.18);
+  --purple: #2b1049;
+  --purple-bright: #9a4dff;
+  --lavender: #e8d7ff;
+  --lavender-light: #f5edff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  background: #0b0618;
+  color: var(--white);
+}
+
+.page-loading {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* NAVBAR */
+
+/* NAVBAR */
+
+.navbar-wrapper {
+  position: fixed;
+  top: 22px;
+  left: 0;
+  width: 100%;
+  padding: 0 5%;
+  z-index: 1000;
+}
+
+.glass-navbar {
+  max-width: 1250px;
+  height: 76px;
+  margin: auto;
+  padding: 0 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  /* Glass appearance */
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(35px) saturate(180%);
+  -webkit-backdrop-filter: blur(35px) saturate(180%);
+
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  border-top: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 20px;
+
+  box-shadow:
+    0 8px 32px rgba(16, 36, 58, 0.08),
+    inset 0 1px 1px rgba(255, 255, 255, 0.8);
+}
+
+/* LOGO */
+
+.navbar-logo {
+  color: var(--navy);
+  font-family: "Playfair Display", serif;
+  font-size: 27px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  line-height: 1;
+}
+
+.navbar-logo span {
+  color: var(--gold);
+}
+
+.navbar-logo small {
+  display: block;
+  font-family: "DM Sans", sans-serif;
+  font-size: 8px;
+  letter-spacing: 2px;
+  margin-top: 6px;
+  font-weight: 500;
+}
+
+/* DESKTOP NAVIGATION */
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 38px;
+}
+
+.nav-link {
+  color: var(--navy);
+  font-size: 13px;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #a9854b;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 1px;
+  bottom: -7px;
+  left: 0;
+  background: var(--gold);
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+/* CTA */
+
+.navbar-cta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 20px;
+  background: var(--navy);
+  color: white;
+  border-radius: 10px;
+  font-size: 12px;
+  transition: 0.3s ease;
+}
+
+.navbar-cta:hover {
+  background: var(--gold);
+  transform: translateY(-2px);
+}
+
+/* MOBILE MENU BUTTON */
+
+.mobile-menu-button {
+  display: none;
+  border: none;
+  background: transparent;
+  color: var(--navy);
+}
+
+/* MOBILE GLASS MENU */
+
+.mobile-glass-menu {
+  display: none;
+  margin-top: 10px;
+  padding: 18px;
+
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(35px) saturate(180%);
+  -webkit-backdrop-filter: blur(35px) saturate(180%);
+
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 18px;
+
+  box-shadow: 0 12px 35px rgba(16, 36, 58, 0.1);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .navbar-wrapper {
+    top: 12px;
+    padding: 0 15px;
+  }
+
+  .glass-navbar {
+    height: 66px;
+    padding: 0 19px;
+  }
+
+  .navbar-links,
+  .navbar-cta {
+    display: none;
+  }
+
+  .mobile-menu-button {
+    width: 44px;
+    height: 44px;
+    flex: 0 0 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+  }
+
+  .mobile-glass-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .mobile-nav-link {
+    padding: 14px 12px;
+    color: var(--navy);
+    font-size: 14px;
+    border-radius: 8px;
+  }
+
+  .mobile-nav-link.active {
+    background: rgba(197, 164, 109, 0.12);
+    color: #a9854b;
+  }
+
+  .mobile-cta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 8px;
+    padding: 14px;
+    background: var(--navy);
+    color: white;
+    border-radius: 9px;
+    font-size: 13px;
+  }
+}
+
+.navbar-logo-icon {
+  width: 58px;
+  height: 58px;
+  object-fit: contain;
+}

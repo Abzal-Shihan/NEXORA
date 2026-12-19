@@ -1,0 +1,1045 @@
+body {
+  background:
+    radial-gradient(ellipse at 18% 0%, rgba(116, 46, 194, 0.2), transparent 38%),
+    #0b0618;
+  color: var(--white);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 110px;
+}
+
+main > section[data-scroll-reveal="section"] {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 700ms ease var(--reveal-delay, 0ms),
+    transform 700ms cubic-bezier(0.2, 0.65, 0.3, 1) var(--reveal-delay, 0ms);
+}
+
+main > section[data-scroll-reveal="section"].is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+[data-scroll-reveal="item"] {
+  opacity: 0;
+  filter: blur(6px);
+  transition:
+    opacity 650ms ease var(--reveal-delay, 0ms),
+    filter 650ms ease var(--reveal-delay, 0ms);
+}
+
+[data-scroll-reveal="item"].is-visible {
+  opacity: 1;
+  filter: blur(0);
+}
+
+.navbar-wrapper {
+  color: var(--white);
+}
+
+.glass-navbar {
+  background: rgba(18, 8, 36, 0.88);
+  border-color: rgba(215, 180, 255, 0.2);
+  border-top-color: rgba(232, 215, 255, 0.3);
+  box-shadow: 0 12px 40px rgba(4, 1, 13, 0.35), inset 0 1px rgba(255, 255, 255, 0.06);
+}
+
+.navbar-logo {
+  color: var(--white);
+}
+
+.navbar-logo-icon {
+  width: 64px;
+  height: 42px;
+  object-fit: contain;
+  vertical-align: middle;
+  border-radius: 4px;
+}
+
+.nav-link,
+.mobile-menu-button {
+  color: var(--lavender);
+}
+
+.nav-link:hover,
+.nav-link.active,
+.mobile-nav-link.active {
+  color: var(--gold-light);
+}
+
+.navbar-cta,
+.mobile-cta {
+  background: linear-gradient(110deg, #7833d3, #a24cff);
+  color: var(--white);
+}
+
+.navbar-cta:hover {
+  background: linear-gradient(110deg, #9148ec, #bc7aff);
+}
+
+.mobile-glass-menu {
+  background: rgba(22, 9, 43, 0.96);
+  border-color: rgba(215, 180, 255, 0.22);
+  box-shadow: 0 12px 35px rgba(4, 1, 13, 0.35);
+}
+
+.mobile-nav-link {
+  color: var(--lavender);
+}
+
+.mobile-nav-link.active {
+  background: rgba(180, 108, 255, 0.16);
+}
+
+.home-page,
+.courses-page,
+.college-details-page {
+  min-height: 100vh;
+  background: transparent;
+  color: var(--white);
+}
+
+.hero-section {
+  position: relative;
+  min-height: 760px;
+  height: 100vh;
+  max-height: 950px;
+  display: block;
+  padding: 0;
+  overflow: hidden;
+  background: #10051f;
+}
+
+.hero-content {
+  position: absolute;
+  z-index: 2;
+  top: auto;
+  bottom: clamp(80px, 10vh, 110px);
+  left: 8%;
+  max-width: 570px;
+  padding: 0;
+}
+
+.hero-content h1 {
+  color: var(--white);
+}
+
+.hero-content h1 span {
+  color: var(--gold-light);
+}
+
+.hero-description {
+  color: var(--lavender);
+}
+
+.hero-eyebrow,
+.trust-item {
+  color: var(--lavender);
+}
+
+.hero-primary-btn {
+  background: linear-gradient(110deg, #7130ca, #983fff);
+  color: var(--white);
+}
+
+.hero-primary-btn:hover {
+  background: linear-gradient(110deg, #8b45e8, #b56cff);
+}
+
+.hero-secondary-btn {
+  color: var(--white);
+}
+
+.hero-visual {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  height: auto;
+  min-height: 0;
+  max-height: none;
+  border-radius: 0;
+}
+
+.hero-image,
+.hero-image-overlay {
+  border-radius: 0;
+}
+
+.hero-image-overlay {
+  background:
+    linear-gradient(90deg, rgba(10, 4, 22, 0.88) 0%, rgba(10, 4, 22, 0.68) 42%, rgba(10, 4, 22, 0.08) 100%),
+    linear-gradient(180deg, rgba(10, 4, 22, 0.34), transparent 55%, rgba(10, 4, 22, 0.32));
+}
+
+.hero-floating-card {
+  left: auto;
+  right: 8%;
+  z-index: 2;
+}
+
+.hero-image-caption {
+  z-index: 2;
+}
+
+.hero-content h1,
+.courses-hero h1,
+.featured-heading h2,
+.college-details-page h1,
+.college-details-page h2,
+.college-details-page h3,
+.directory-heading h2,
+.directory-card-content h3 {
+  color: var(--white);
+}
+
+.hero-eyebrow,
+.intro-label,
+.section-eyebrow,
+.college-location,
+.directory-state,
+.directory-icon,
+.course-enquiry,
+.college-view-details svg {
+  color: var(--gold-light);
+}
+
+.hero-content h1 span,
+.courses-hero h1 span,
+.featured-heading h2 span,
+.college-section-heading h2 span {
+  color: var(--gold-light);
+}
+
+.hero-description,
+.intro-content h2 span,
+.trust-item,
+.courses-hero p,
+.college-count,
+.directory-location,
+.directory-description,
+.college-detail-location,
+.college-detail-content > p,
+.college-section-heading p,
+.why-college-card p,
+.courses-not-listed p,
+.college-not-found p {
+  color: var(--muted);
+}
+
+.hero-primary-btn,
+.college-primary-button,
+.college-view-details {
+  background: linear-gradient(110deg, #7130ca, #983fff);
+  border-color: transparent;
+  color: var(--white);
+}
+
+.hero-primary-btn:hover,
+.college-primary-button:hover,
+.college-view-details:hover {
+  background: linear-gradient(110deg, #8b45e8, #b56cff);
+  color: var(--white);
+}
+
+.hero-secondary-btn,
+.intro-link,
+.view-all-link,
+.college-link,
+.college-website-link,
+.college-view-details {
+  color: var(--lavender);
+}
+
+.hero-secondary-btn,
+.view-all-link {
+  border-color: var(--gold);
+}
+
+.hero-secondary-btn:hover,
+.intro-link:hover,
+.view-all-link:hover,
+.college-link:hover,
+.college-website-link:hover {
+  color: var(--gold-light);
+}
+
+.trust-divider {
+  background: rgba(215, 180, 255, 0.28);
+}
+
+.hero-image-overlay {
+  background: linear-gradient(180deg, rgba(20, 7, 42, 0.05), rgba(20, 7, 42, 0.58));
+}
+
+.hero-floating-card,
+.college-card,
+.directory-card,
+.why-college-card,
+.available-course-card,
+.courses-not-listed,
+.no-colleges {
+  background: linear-gradient(145deg, #1d1034, #140a25);
+  border: 1px solid var(--border);
+  color: var(--white);
+}
+
+.floating-icon,
+.directory-icon,
+.available-course-icon {
+  background: rgba(180, 108, 255, 0.16);
+  color: var(--gold-light);
+}
+
+.hero-floating-card strong,
+.college-details h3,
+.college-link,
+.available-course-card {
+  color: var(--white);
+}
+
+.hero-floating-card span,
+.college-location,
+.college-details p {
+  color: var(--muted);
+}
+
+.home-intro,
+.college-directory,
+.available-courses-section {
+  background: #10091e;
+  border-color: var(--border);
+}
+
+.home-intro {
+  background:
+    radial-gradient(ellipse at 86% 0%, rgba(116, 46, 194, 0.18), transparent 42%),
+    linear-gradient(145deg, #10091e, #170b2a);
+}
+
+.featured-colleges,
+.why-college-section,
+.courses-hero {
+  background:
+    radial-gradient(ellipse at 80% 0%, rgba(103, 44, 168, 0.2), transparent 52%),
+    linear-gradient(145deg, #180b2d, #10081d);
+}
+
+.college-image::after {
+  background: linear-gradient(180deg, transparent 48%, rgba(17, 6, 34, 0.78));
+}
+
+.college-card:hover,
+.directory-card:hover,
+.why-college-card:hover {
+  box-shadow: 0 18px 45px rgba(4, 1, 13, 0.35), 0 0 24px rgba(154, 77, 255, 0.1);
+}
+
+.college-directory {
+  color: var(--white);
+}
+
+.location-filters button {
+  border-color: var(--border);
+  color: var(--lavender);
+}
+
+.location-filters button:hover,
+.location-filters button.filter-active {
+  background: linear-gradient(110deg, #7130ca, #983fff);
+  border-color: transparent;
+  color: var(--white);
+}
+
+.college-search {
+  background: #1a0d2d;
+  border-color: var(--border);
+  color: var(--lavender);
+}
+
+.college-search input {
+  background: transparent;
+  color: var(--white);
+}
+
+.college-search input::placeholder,
+.form-group input::placeholder {
+  color: #9d8ab8;
+}
+
+.directory-image {
+  background: #1b1030;
+}
+
+.directory-image-placeholder {
+  background: linear-gradient(135deg, #24133d, #160b29);
+  color: var(--muted);
+}
+
+.directory-state {
+  background: rgba(19, 8, 36, 0.86);
+}
+
+.courses-cta,
+.college-enquiry-section {
+  background:
+    radial-gradient(ellipse at 15% 15%, rgba(150, 73, 235, 0.25), transparent 45%),
+    linear-gradient(120deg, #16082b, #241044);
+  color: var(--white);
+}
+
+.courses-cta > span,
+.enquiry-form-heading > span {
+  color: var(--gold-light);
+}
+
+.courses-cta a,
+.whatsapp-submit-button {
+  background: linear-gradient(110deg, #8d3ce5, #b46cff);
+  color: var(--white);
+}
+
+.courses-cta a:hover,
+.whatsapp-submit-button:hover {
+  background: linear-gradient(110deg, #a757f5, #ca91ff);
+  color: var(--white);
+}
+
+.college-detail-image,
+.college-detail-image-placeholder {
+  background: #1b1030;
+  color: var(--muted);
+}
+
+.college-image-label {
+  background: rgba(18, 8, 36, 0.86);
+  color: var(--white);
+}
+
+.why-number {
+  color: rgba(232, 215, 255, 0.32);
+}
+
+.available-course-card {
+  border-color: var(--border);
+}
+
+.available-course-card:hover,
+.available-course-card.selected {
+  border-color: var(--gold);
+  background: #24123c;
+}
+
+.college-enquiry-section {
+  border-top: 1px solid var(--border);
+}
+
+.enquiry-college-info {
+  border-color: rgba(215, 180, 255, 0.2);
+}
+
+.enquiry-college-info span {
+  color: var(--muted);
+}
+
+.enquiry-form-card {
+  background: linear-gradient(145deg, #211238, #180d2a);
+  border: 1px solid var(--border);
+  color: var(--white);
+}
+
+.enquiry-form-heading p,
+.form-disclaimer {
+  color: var(--muted);
+}
+
+.form-group input,
+.form-group select {
+  border-color: rgba(215, 180, 255, 0.22);
+  background: #12091f;
+  color: var(--white);
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(180, 108, 255, 0.14);
+}
+
+.form-group label span {
+  color: var(--gold-light);
+}
+
+.courses-not-listed svg,
+.college-not-found a {
+  color: var(--gold-light);
+}
+
+::selection {
+  background: rgba(180, 108, 255, 0.4);
+  color: var(--white);
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold-light);
+  outline-offset: 3px;
+}
+
+@media (max-width: 768px) {
+  html {
+    scroll-padding-top: 90px;
+  }
+
+  .hero-section {
+    height: 100svh;
+    min-height: 780px;
+    max-height: none;
+  }
+
+  .hero-content {
+    top: auto;
+    bottom: 95px;
+    left: 6%;
+    width: 88%;
+  }
+
+  .hero-image-overlay {
+    background:
+      linear-gradient(180deg, rgba(10, 4, 22, 0.76), rgba(10, 4, 22, 0.3) 68%, rgba(10, 4, 22, 0.74)),
+      linear-gradient(90deg, rgba(10, 4, 22, 0.55), rgba(10, 4, 22, 0.06));
+  }
+
+  .hero-floating-card {
+    left: 6%;
+    right: auto;
+    bottom: 65px;
+    padding: 14px 16px;
+  }
+
+  .hero-image-caption {
+    bottom: 20px;
+    left: 6%;
+    right: 6%;
+    font-size: 8px;
+  }
+
+  .mobile-nav-link.active {
+    color: var(--gold-light);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  main > section[data-scroll-reveal="section"],
+  [data-scroll-reveal="item"] {
+    opacity: 1;
+    filter: none;
+    transform: none;
+    transition: none;
+  }
+}
+
+:root {
+  --site-ink: #271d30;
+  --site-muted: #655b6d;
+  --site-accent: #68458a;
+  --site-accent-deep: #39214f;
+  --site-border: rgba(47, 31, 60, 0.14);
+  --site-light-background:
+    radial-gradient(
+      ellipse 70% 52% at 0% 0%,
+      rgba(48, 27, 67, 0.16),
+      rgba(48, 27, 67, 0.04) 42%,
+      transparent 76%
+    ),
+    linear-gradient(145deg, #fbf9fd 0%, #f5f1f8 58%, #f8f5fb 100%);
+}
+
+body {
+  background: var(--site-light-background);
+  background-attachment: fixed;
+  color: var(--site-ink);
+}
+
+body.courses-page-active {
+  background-attachment: scroll;
+}
+
+body.courses-page-active .glass-navbar {
+  background: #1c0f29;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+.home-page,
+.courses-page,
+.college-details-page {
+  background: var(--site-light-background);
+  color: var(--site-ink);
+}
+
+.glass-navbar {
+  background: rgba(28, 15, 41, 0.94);
+  border-color: rgba(215, 180, 255, 0.22);
+  border-top-color: rgba(232, 215, 255, 0.3);
+  box-shadow: 0 12px 40px rgba(34, 21, 45, 0.18);
+}
+
+.navbar-logo,
+.nav-link,
+.mobile-menu-button {
+  color: #f5edff;
+}
+
+.nav-link:hover,
+.nav-link.active,
+.mobile-nav-link.active {
+  color: #d7b4ff;
+}
+
+.navbar-cta,
+.mobile-cta {
+  color: #ffffff;
+}
+
+.mobile-glass-menu {
+  background: rgba(28, 15, 41, 0.98);
+  border-color: rgba(215, 180, 255, 0.24);
+  box-shadow: 0 12px 35px rgba(34, 21, 45, 0.2);
+}
+
+.mobile-nav-link {
+  color: #f1e8fa;
+}
+
+.home-page .hero-section {
+  background: var(--site-light-background);
+}
+
+.home-page .hero-image {
+  filter: saturate(0.78);
+}
+
+.home-page .hero-image-overlay {
+  background:
+    radial-gradient(
+      ellipse 70% 56% at 0% 0%,
+      rgba(47, 26, 64, 0.28),
+      rgba(47, 26, 64, 0.08) 44%,
+      transparent 78%
+    ),
+    linear-gradient(
+      90deg,
+      rgba(251, 249, 253, 0.96) 0%,
+      rgba(251, 249, 253, 0.9) 42%,
+      rgba(251, 249, 253, 0.36) 100%
+    ),
+    linear-gradient(0deg, rgba(247, 243, 250, 0.5), transparent 48%);
+}
+
+.home-page .hero-content h1,
+.home-page .intro-heading h2,
+.home-page .preferred-heading h2 {
+  color: var(--site-ink);
+}
+
+.home-page .hero-content h1 span,
+.home-page .intro-heading h2 span,
+.home-page .preferred-heading h2 span {
+  color: var(--site-accent);
+}
+
+.home-page .hero-eyebrow,
+.home-page .hero-description,
+.home-page .trust-item {
+  color: var(--site-muted);
+}
+
+.home-page .hero-eyebrow {
+  width: fit-content;
+  padding: 8px 12px;
+  border: 1px solid rgba(104, 69, 138, 0.18);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.home-page .eyebrow-line,
+.home-page .trust-item svg {
+  color: var(--site-accent);
+  background-color: var(--site-accent);
+}
+
+.home-page .hero-primary-btn {
+  background: var(--site-accent-deep);
+  color: #ffffff;
+}
+
+.home-page .hero-primary-btn:hover {
+  background: #50336d;
+  color: #ffffff;
+}
+
+.home-page .hero-secondary-btn {
+  color: var(--site-accent-deep);
+  border-color: var(--site-accent);
+}
+
+.home-page .hero-secondary-btn:hover {
+  background: rgba(104, 69, 138, 0.08);
+  color: var(--site-accent-deep);
+}
+
+.home-page .home-intro,
+.home-page .preferred-colleges,
+.courses-page .courses-hero,
+.courses-page .college-directory,
+.courses-page .courses-cta,
+.college-details-page .college-detail-hero,
+.college-details-page .why-college-section,
+.college-details-page .available-courses-section,
+.college-details-page .college-enquiry-section {
+  background: var(--site-light-background);
+  color: var(--site-ink);
+}
+
+.home-page .home-intro {
+  border-color: var(--site-border);
+}
+
+.home-page .preferred-colleges {
+  border-color: var(--site-border);
+}
+
+.home-page .section-eyebrow,
+.courses-page .section-eyebrow,
+.college-details-page .section-eyebrow {
+  color: var(--site-accent);
+}
+
+.home-page .intro-content p,
+.home-page .preferred-heading p,
+.home-page .preferred-image-note,
+.courses-page .courses-hero p,
+.courses-page .college-count,
+.college-details-page .college-detail-content > p,
+.college-details-page .college-section-heading p,
+.college-details-page .enquiry-intro > p {
+  color: var(--site-muted);
+}
+
+.home-page .intro-link,
+.home-page .preferred-view-all a {
+  color: var(--site-accent-deep);
+}
+
+.home-page .preferred-card-info h3,
+.home-page .preferred-card-info span {
+  color: #ffffff;
+}
+
+.home-page .carousel-indicators button {
+  background: transparent;
+}
+
+.home-page .carousel-indicators button::before {
+  background: #9c8aaa;
+}
+
+.home-page .carousel-indicators button.indicator-active::before {
+  background: var(--site-accent);
+}
+
+.courses-page .courses-hero h1,
+.courses-page .directory-heading h2,
+.courses-page .courses-cta h2,
+.college-details-page .college-detail-content h1,
+.college-details-page .college-section-heading h2,
+.college-details-page .enquiry-intro > h2,
+.college-details-page .college-not-found h1 {
+  color: var(--site-ink);
+}
+
+.courses-page .courses-hero h1 span,
+.college-details-page .college-section-heading h2 span {
+  color: var(--site-accent);
+}
+
+.courses-page .courses-hero .section-eyebrow,
+.courses-page .courses-cta > span,
+.college-details-page .enquiry-intro .section-eyebrow {
+  color: var(--site-accent);
+}
+
+.courses-page .location-filters button {
+  border-color: var(--site-border);
+  color: var(--site-accent-deep);
+}
+
+.courses-page .location-filters button:hover,
+.courses-page .location-filters button.filter-active {
+  background: var(--site-accent-deep);
+  border-color: var(--site-accent-deep);
+  color: #ffffff;
+}
+
+.courses-page .college-search {
+  border-color: var(--site-border);
+  background: #ffffff;
+  color: var(--site-accent);
+}
+
+.courses-page .college-search input {
+  color: var(--site-ink);
+}
+
+.courses-page .directory-card {
+  background: #2b1d39;
+}
+
+.courses-page .directory-image:has(.directory-image-placeholder) {
+  background:
+    radial-gradient(
+      ellipse 70% 58% at 0% 0%,
+      rgba(48, 27, 67, 0.13),
+      transparent 76%
+    ),
+    linear-gradient(145deg, #f3edf8, #e8def0);
+}
+
+.courses-page .directory-image:has(.directory-image-placeholder)
+  .directory-image-placeholder {
+  background: transparent;
+  color: var(--site-accent-deep);
+}
+
+.courses-page .directory-image:has(.directory-image-placeholder)
+  .directory-image-overlay {
+  background: linear-gradient(
+    145deg,
+    rgba(251, 249, 253, 0.08),
+    rgba(251, 249, 253, 0.18)
+  );
+}
+
+.courses-page .directory-image:has(.directory-image-placeholder)
+  .image-placeholder-content p {
+  color: var(--site-muted);
+}
+
+.courses-page .directory-image:has(.directory-image-placeholder)
+  .directory-location {
+  color: var(--site-muted);
+}
+
+.courses-page .directory-image:has(.directory-image-placeholder)
+  .directory-location svg {
+  color: var(--site-accent);
+}
+
+.courses-page .directory-image:has(.directory-image-placeholder)
+  .directory-card-title h3 {
+  color: var(--site-ink);
+}
+
+.courses-page .directory-image:has(.directory-image-placeholder)
+  .college-view-details {
+  background: var(--site-accent-deep);
+  color: #ffffff;
+}
+
+.courses-page .directory-image:has(.directory-image-placeholder)
+  .college-view-details svg {
+  color: #ffffff;
+}
+
+.courses-page .no-colleges {
+  background: rgba(255, 255, 255, 0.88);
+  border-color: var(--site-border);
+  color: var(--site-ink);
+}
+
+.courses-page .no-colleges h3 {
+  color: var(--site-ink);
+}
+
+.courses-page .no-colleges p {
+  color: var(--site-muted);
+}
+
+.courses-page .courses-cta {
+  border-top: 1px solid var(--site-border);
+}
+
+.courses-page .courses-cta a {
+  background: var(--site-accent-deep);
+  border-color: var(--site-accent-deep);
+  color: #ffffff;
+}
+
+.courses-page .courses-cta a:hover {
+  background: #50336d;
+  border-color: #50336d;
+}
+
+.college-details-page .college-breadcrumb {
+  color: var(--site-muted);
+}
+
+.college-details-page .college-breadcrumb a,
+.college-details-page .college-not-found a {
+  color: var(--site-accent-deep);
+}
+
+.college-details-page .college-detail-hero {
+  background:
+    radial-gradient(
+      ellipse 60% 70% at 0% 0%,
+      rgba(48, 27, 67, 0.12),
+      transparent 76%
+    ),
+    linear-gradient(145deg, #fbf9fd, #f4eff8);
+}
+
+.college-details-page .college-detail-location {
+  color: var(--site-muted);
+}
+
+.college-details-page .college-primary-button {
+  background: var(--site-accent-deep);
+  color: #ffffff;
+}
+
+.college-details-page .college-primary-button:hover {
+  background: #50336d;
+  color: #ffffff;
+}
+
+.college-details-page
+  .college-detail-image:has(.college-detail-image-placeholder) {
+  background:
+    radial-gradient(
+      ellipse 70% 58% at 0% 0%,
+      rgba(48, 27, 67, 0.14),
+      transparent 76%
+    ),
+    linear-gradient(145deg, #f3edf8, #e8def0);
+}
+
+.college-details-page .college-detail-image-placeholder {
+  background: transparent;
+  color: var(--site-accent-deep);
+}
+
+.college-details-page
+  .college-detail-image:has(.college-detail-image-placeholder)
+  .college-image-label {
+  border: 1px solid var(--site-border);
+  background: rgba(251, 249, 253, 0.88);
+  color: var(--site-ink);
+}
+
+.college-details-page .why-college-section {
+  background:
+    radial-gradient(
+      ellipse 70% 50% at 0% 0%,
+      rgba(48, 27, 67, 0.1),
+      transparent 76%
+    ),
+    #f1ecf6;
+}
+
+.college-details-page .why-college-card,
+.college-details-page .available-course-card,
+.college-details-page .courses-not-listed {
+  background: rgba(255, 255, 255, 0.82);
+  border-color: var(--site-border);
+  color: var(--site-ink);
+}
+
+.college-details-page .why-college-card p,
+.college-details-page .courses-not-listed p {
+  color: var(--site-muted);
+}
+
+.college-details-page .why-number {
+  color: rgba(57, 33, 79, 0.28);
+}
+
+.college-details-page .available-course-card > span,
+.college-details-page .courses-not-listed h3 {
+  color: var(--site-ink);
+}
+
+.college-details-page .available-course-icon {
+  background: #eee7f5;
+  color: var(--site-accent);
+}
+
+.college-details-page .available-course-card:hover,
+.college-details-page .available-course-card.selected {
+  border-color: var(--site-accent);
+  background: #f1e9f8;
+}
+
+.college-details-page .college-enquiry-section {
+  border-top: 1px solid var(--site-border);
+}
+
+.college-details-page .enquiry-college-info {
+  border-color: var(--site-border);
+}
+
+.college-details-page .enquiry-college-info strong {
+  color: var(--site-ink);
+}
+
+.college-details-page .enquiry-college-info span {
+  color: var(--site-muted);
+}
+
+.college-details-page .enquiry-form-card {
+  background: #ffffff;
+  border-color: var(--site-border);
+  color: var(--site-ink);
+  box-shadow: 0 24px 70px rgba(39, 29, 48, 0.1);
+}
+
+.college-details-page .enquiry-form-heading h3 {
+  color: var(--site-ink);
+}
+
+.college-details-page .enquiry-form-heading p,
+.college-details-page .form-disclaimer {
+  color: var(--site-muted);
+}
+
+.college-details-page .form-group input,
+.college-details-page .form-group select {
+  border-color: var(--site-border);
+  background: #faf8fc;
+  color: var(--site-ink);
+}
+
+.college-details-page .whatsapp-submit-button {
+  background: var(--site-accent-deep);
+  color: #ffffff;
+}
+
+.college-details-page .whatsapp-submit-button:hover {
+  background: #50336d;
+  color: #ffffff;
+}
+
+:focus-visible {
+  outline-color: var(--site-accent);
+}
+
+::selection {
+  background: rgba(104, 69, 138, 0.22);
+  color: var(--site-ink);
+}
