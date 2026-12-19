@@ -19,6 +19,7 @@ function Courses() {
     "All",
     "Mangalore",
     "Bangalore",
+    "Udupi",
     "Kerala",
   ];
 
