@@ -7,9 +7,8 @@ import {
 } from "lucide-react";
 
 import { colleges } from "../data/colleges";
+import { WHATSAPP_LINK } from "../constants/contact";
 import "./Courses.css";
-
-const WHATSAPP_LINK = "https://wa.me/919744477168";
 
 function Courses() {
   const [activeLocation, setActiveLocation] = useState("All");

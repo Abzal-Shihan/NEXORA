@@ -11,9 +11,8 @@ import {
 } from "lucide-react";
 
 import { colleges } from "../data/colleges";
+import { WHATSAPP_NUMBER } from "../constants/contact";
 import "./CollegeDetails.css";
-
-const WHATSAPP_NUMBER = "919744477168";
 
 function CollegeDetails() {
   const { id } = useParams();

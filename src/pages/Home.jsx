@@ -10,9 +10,8 @@ import {
 } from "lucide-react";
 
 import { colleges } from "../data/colleges";
+import { WHATSAPP_LINK } from "../constants/contact";
 import "./Home.css";
-
-const WHATSAPP_LINK = "https://wa.me/919744477168";
 const preferredCollegeIds = [1, 2, 4];
 const preferredColleges = colleges.filter((college) =>
   preferredCollegeIds.includes(college.id)

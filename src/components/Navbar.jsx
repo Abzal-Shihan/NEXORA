@@ -2,8 +2,7 @@ import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
 import { Menu, X, ArrowUpRight } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
-
-const WHATSAPP_LINK = "https://wa.me/919744477168";
+import { WHATSAPP_LINK } from "../constants/contact";
 
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
